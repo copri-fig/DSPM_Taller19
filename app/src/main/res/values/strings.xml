@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">DSPM_TALLER19</string>
+    <string name="tv1">Titulo</string>
+    <string name="tv2">Descripcion</string>
+    <string-array name="clubes">
+        <item>Arsenal</item>
+        <item>FC Barcelona</item>
+        <item>Bayern Munich</item>
+        <item>Chelsea</item>
+        <item>Liverpool</item>
+        <item>Manchester City</item>
+        <item>Manchester United</item>
+        <item>PSG</item>
+        <item>Real Madrid</item>
+        <item>Tottenham</item>
+    </string-array>
+    <string-array name="costo">
+        <item>Inglaterra\nValor de marca: 357M\n Valor de equipo: 2.2B</item>
+        <item>España\nValor de marca: 919M\n Valor de equipo: 5.5B</item>
+        <item>Alemania\nValor de marca: 908M\n Valor de equipo: 4.8B</item>
+        <item>Inglaterra\nValor de marca: 408M\n Valor de equipo: 3.1B</item>
+        <item>Inglaterra\nValor de marca: 840M\n Valor de equipo: 5.2B</item>
+        <item>Inglaterra\nValor de marca: 877M\n Valor de equipo: 4.9B</item>
+        <item>Inglaterra\nValor de marca: 1.003B\n Valor de equipo: 6.0B</item>
+        <item>Francia\nValor de marca: 791M\n Valor de equipo: 4.2B</item>
+        <item>España\nValor de marca: 1.014B\n Valor de equipo: 6.07B</item>
+        <item>Inglaterra\nValor de marca: 454M\n Valor de equipo: 2.8B</item>
+    </string-array>
+</resources>
